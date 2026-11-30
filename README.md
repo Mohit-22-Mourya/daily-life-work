@@ -760,3 +760,11 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
 - 💻 **Computer Networks (CN):** Undertake comprehensive revision and solve DPPs covering the *MAC Sublayer*.
 
 > **Error Control and Routing consolidated alongside COA Pipelining PYQs. Preparing for a decisive wrap-up of COA and MAC Sublayer tomorrow! 💪🚀**
+
+## 📚 November 29, 2026
+
+* Exhaustively solved all chapter-wise **Previous Year Questions (PYQs)** for **Computer Organization and Architecture (COA)**. ✅
+* Kept the academic momentum steady ahead of the upcoming examination schedule. 💪
+* **Next target: Clear the pending COA DPPs and pivot toward intensive Machine Learning (ML) preparation for the December 1st End-Semester Examination.** 🎯
+
+> **COA PYQs conquered. Shifting focus to pending DPPs and ML revision.** 🚀
