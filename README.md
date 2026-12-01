@@ -768,3 +768,26 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
 * **Next target: Clear the pending COA DPPs and pivot toward intensive Machine Learning (ML) preparation for the December 1st End-Semester Examination.** 🎯
 
 > **COA PYQs conquered. Shifting focus to pending DPPs and ML revision.** 🚀
+
+## 📅 30 November 2026 — Daily Progress
+
+- 📚 **Machine Learning (ML):** Finalized revision for tomorrow's End-Semester Exam. ✅
+- 🏆 **VBYLD 2027:** Selected for the State-Level PPT round. 🎤
+
+### 🎯 Tomorrow's Targets (1 Dec)
+- 📝 **End-Semester Exam:** Appear for the *ML* paper.
+- 📊 **VBYLD 2027:** Begin State-Level PPT deck preparation.
+
+> **ML exam prep finalized and VBYLD State-Level PPT qualification secured. Ready for tomorrow! 💪🎯🚀**
+
+## 📅 1 December 2026 — Daily Progress
+
+- 📝 **End-Semester Exam:** Appeared for the *Machine Learning (ML)* examination. ✅
+- ⛽ **Errands & Rest:** Refueled the bike en route home, had lunch, and took an afternoon nap to recuperate. 😴
+- 💻 **GATE CS Prep:** Solved *Computer Organization & Architecture (COA)* DPPs on *Pipelining* and revised the *Computer Networks (CN) MAC Sublayer*. 📚
+
+### 🎯 Tomorrow's Targets (2 Dec)
+- 📋 **VBYLD 2027:** Submit the participation form at the *Bahatarai Indoor Stadium* office.
+- 📖 **End-Semester Exam Prep:** Prepare intensively for the *Data Mining and Warehousing (DMW)* examination scheduled for 3rd December.
+
+> **ML exam attempted, followed by COA Pipelining DPPs and CN MAC Sublayer revision. Pivoting to VBYLD documentation and DMW prep tomorrow! 💪🎯🚀**
