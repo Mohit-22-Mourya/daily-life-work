@@ -791,3 +791,12 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
 - 📖 **End-Semester Exam Prep:** Prepare intensively for the *Data Mining and Warehousing (DMW)* examination scheduled for 3rd December.
 
 > **ML exam attempted, followed by COA Pipelining DPPs and CN MAC Sublayer revision. Pivoting to VBYLD documentation and DMW prep tomorrow! 💪🎯🚀**
+
+## 📚 02 December 2026 — Daily Progress
+
+- Submitted the participation form to **Abhinav Shastri Sir** at **Bahatrai Stadium** and returned home. ✅
+- Completed **DBMS Chapter 1 (Relational Models and Normal Forms) PYQs**. ✅
+- Prepared key concepts for the upcoming **DMW end-semester examination**. 📖
+- **Next target: Appear for the DMW end-semester examination on 3rd December.** 🎯
+
+> **Administrative tasks wrapped up; academic momentum holds steady.** 🚀
