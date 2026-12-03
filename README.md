@@ -784,7 +784,7 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
 
 - 📝 **End-Semester Exam:** Appeared for the *Machine Learning (ML)* examination. ✅
 - ⛽ **Errands & Rest:** Refueled the bike en route home, had lunch, and took an afternoon nap to recuperate. 😴
-- 💻 **GATE CS Prep:** Solved *Computer Organization & Architecture (COA)* DPPs on *Pipelining* and revised the *Computer Networks (CN) MAC Sublayer*. 📚
+- 💻 **GATE CS Prep:** Solved *Computer Organization & Architecture (COA)* DPPs on *Pipelining*. 📚
 
 ### 🎯 Tomorrow's Targets (2 Dec)
 - 📋 **VBYLD 2027:** Submit the participation form at the *Bahatarai Indoor Stadium* office.
