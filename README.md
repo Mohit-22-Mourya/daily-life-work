@@ -923,3 +923,29 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
 - 🚀 **AyuMarg:** Finalize remaining post-testing refinements and deployment checks. 🔧
 
 > **Completed the ML practical and viva, rested up, debugged AyuMarg with the team, and wrapped up with late-night chess!** 💪🎯🚀
+
+## 📅 12 December 2026 — Daily Progress
+
+- 🧺 **Morning Routine:** Woke up and completed laundry chores. ✨
+- 🧪 **Practical Exam:** Appeared for the *Internet and Web Technologies (IWT)* practical exam at 12:00 PM. ✅
+- 📄 **Administration:** Collected the admission form from the Student Section. 🏛️
+- 🛕 **Evening Devotion:** Visited *Shani Dev Temple*. 🙏
+- 💻 **Project Sprint:** Collaborated on *AayuMarg* and joined an online team sync. 🚀
+- ♟️ **Chess:** Competed in an online *Lichess* tournament. 🏆
+
+### 🎯 Tomorrow's Targets (13 Dec)
+
+- 💻 **GATE CS Prep:** Solve *GATE CS* practice sets and revise core topics. 📚
+- 🚀 **AayuMarg:** Execute action items from tonight's team sync. 🔧
+
+> **Completed the IWT practical, collected the admission form, visited Shani Dev Temple, synced on AayuMarg, and played a Lichess tournament!** 💪🎯🚀
+
+## 📅 13 December 2026 — Daily Progress
+
+- 🚆 **Raipur Trip:** Traveled via *Hasdeo Express* for my cousin brother's *Tilak* ceremony, enjoyed a festive day, and returned late at night aboard the *Gondia–Barauni Express*. 🎉
+
+### 🎯 Tomorrow's Targets (14 Dec)
+
+- 🎓 **Minor Project Viva:** Present and demonstrate the minor project to external examiners at college. 💻
+
+> **Celebrated my cousin's Tilak ceremony in Raipur and returned late at night—gearing up for tomorrow's minor project demonstration and external viva!** 💪🎯🚀
