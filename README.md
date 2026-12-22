@@ -1051,3 +1051,12 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
 - **Next target: Revise Aptitude concepts and tackle Theory of Computation (TOC) PYQs.** 🎯
 
 > **Addressing application hurdles while maintaining momentum in exam preparation. 🚀**
+
+## 📅 December 22, 2026 — TOC Revision & Administrative Errand
+
+* Visited the **Tehsil office** to initiate the **Central Caste Certificate** process and submitted the required prescribed format. 🏛️
+* Revised **DFA and NFA** fundamentals to reinforce core automata concepts. 📚
+* Solved and thoroughly analyzed **Chapter 1 (DFA/NFA) TOC Previous Year Questions (PYQs)**. ✅
+* Sustained steady progress despite dealing with a **mild cold** throughout the day. 🤧
+
+> **Administrative task initiated. TOC fundamentals sharpened. Consistency maintained despite fatigue. 💪🚀**
