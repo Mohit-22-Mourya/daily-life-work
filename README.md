@@ -1043,3 +1043,11 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
   - 🥉 **FreeElosPlease** — Performance: **1470** | Games: **8** | Win Rate: **50%** | Berserk: **0%**
 
 > **Dynamic Programming mastered. Undefeated arena champion. Consistency prevails. 🚀🏆**
+
+## 📚 December 21, 2026 — IIT JAM Scrutiny & GATE Revision
+
+- Received an email flagging a **scrutiny defect in my IIT JAM application** concerning the **caste certificate**. 📩⚠️
+- Resolved important **Algorithms Previous Year Questions (PYQs)** and completed the **Super 20 + Mahaabhyas session** by **Aditya Jain Sir** on YouTube. ✅💻
+- **Next target: Revise Aptitude concepts and tackle Theory of Computation (TOC) PYQs.** 🎯
+
+> **Addressing application hurdles while maintaining momentum in exam preparation. 🚀**
