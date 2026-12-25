@@ -1060,3 +1060,26 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
 * Sustained steady progress despite dealing with a **mild cold** throughout the day. 🤧
 
 > **Administrative task initiated. TOC fundamentals sharpened. Consistency maintained despite fatigue. 💪🚀**
+
+## 📅 December 23, 2026 — Administrative Follow-up, Excursion & TOC Revision
+
+- Followed up at the **Tehsil office** regarding the **Central Caste Certificate**; owing to standard bureaucratic processing timelines, issuance is expected in approximately **one week**. 🏛️
+- Sent a formal email to **IIT Kharagpur** requesting a **two-day extension** of the application rectification window to accommodate the document delay. 📩⚠️
+- Embarked on a planned day trip with friends to **Madku Dweep** and **Talagaon**, enjoying **boating**, preparing **Maggi**, and creating lasting memories. 🚣‍♂️🍜
+- Unwound briefly with **reels** after returning exhausted from the excursion, before refocusing on study commitments. 😮‍💨
+- Completed a thorough revision of the **Regular Expressions** chapter in **Theory of Computation (TOC)**. ✅📚
+
+### 🎯 Tomorrow's Targets (24 Dec)
+- 📊 **Quantitative Aptitude:** Complete all pending **Daily Practice Problems (DPPs)**. 📝
+- 🧠 **TOC Mastery:** Solve the complete set of **TOC Previous Year Questions (PYQs)**. ✅
+- 💻 **YouTube Sessions:** Finish the **Mahaabhyas lecture** alongside the **Super 20 practice sessions**. 🚀
+
+> **Administrative hurdle escalated, rejuvenating memories forged, and TOC momentum preserved despite fatigue. 💪🎯🚀**
+
+## 📚 December 24, 2026
+- Completed **Regular Expression PYQs** and revised the **Regular Language** chapter in **TOC**. ✅
+- Finished the **Super 20 lectures** for both **TOC** and **Computer Networks (CN)**. ✅
+- Completed **Quantitative Aptitude** up to **DPP 6**. ✅
+- **Next target: Finish remaining Quantitative Aptitude DPPs, complete all TOC PYQs, watch the Mahaabhyas lecture.** 🎯
+
+> **Consistent progress today. Ready to wrap up the remaining targets tomorrow.** 🚀
