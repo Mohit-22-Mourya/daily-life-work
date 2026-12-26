@@ -1083,3 +1083,12 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
 - **Next target: Finish remaining Quantitative Aptitude DPPs, complete all TOC PYQs, watch the Mahaabhyas lecture.** 🎯
 
 > **Consistent progress today. Ready to wrap up the remaining targets tomorrow.** 🚀
+
+## 📚 December 25, 2026 — TOC & Mahaabhyas Prep
+
+- Completed **Theory of Computation (TOC) Chapter 3 (Regular Expressions) PYQs**. ✅
+- Finished the **Mahaabhyas lecture** to strengthen core concepts and exam readiness. 🎯
+- Maintained consistent momentum in competitive exam preparation. 💪
+- **Next target: Finish remaining Quantitative Aptitude DPPs and complete all TOC PYQs.** 🚀
+
+> **Consistent progress today — keeping the preparation sharp and moving forward. 📚🚀**
