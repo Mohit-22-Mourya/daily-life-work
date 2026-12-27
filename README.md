@@ -1092,3 +1092,12 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
 - **Next target: Finish remaining Quantitative Aptitude DPPs and complete all TOC PYQs.** 🚀
 
 > **Consistent progress today — keeping the preparation sharp and moving forward. 📚🚀**
+
+## 📚 December 26, 2026 — TOC (Grammar, CFL & PDA) & Aptitude Prep
+
+- Revised **Theory of Computation (TOC) Chapter 4 (Grammar)** and **Chapter 5 (CFL & PDA)**, completing all corresponding **Previous Year Questions (PYQs)**. ✅
+- Completed **Quantitative Aptitude DPP 8**. ✅
+- Maintained consistent momentum across core **GATE** subjects. 💪
+- **Next target: Complete remaining Quantitative Aptitude DPPs and wrap up the remaining TOC chapters and PYQs.** 🎯
+
+> **Major TOC milestones cleared today. Staying sharp and pushing forward.** 🚀
