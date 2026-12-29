@@ -1101,3 +1101,21 @@ A productive day balancing project improvements, core CS concepts, and aptitude 
 - **Next target: Complete remaining Quantitative Aptitude DPPs and wrap up the remaining TOC chapters and PYQs.** 🎯
 
 > **Major TOC milestones cleared today. Staying sharp and pushing forward.** 🚀
+
+## 📚 December 27, 2026 — TOC (Turing Machines & Decidability) & Chess Tournament
+
+- Revised **Theory of Computation (TOC)** chapters on **Turing Machines** and **Decidability & Undecidability**, and concluded the **final pending lecture** on **Decidability**. ✅
+- Executed and analyzed **Previous Year Questions (PYQs)** for the **Turing Machines** chapter. ✅
+- Completed the **Most Repeated PYQs** video session comprising **21 high-yield questions** by **Venkat Sir**. 🎯
+- Participated in a **Swiss-format** collegiate online **chess tournament** on **Lichess**, balancing strategic recreation with exam preparation. ♟️
+- **Next target: Consolidate Decidability PYQs and wrap up remaining Quantitative Aptitude DPPs.** 🚀
+
+> **Core TOC curriculum fully navigated while keeping strategic focus sharp. Onward and upward.** 💪🚀
+
+## 📚 December 28, 2026 — Engineering Mathematics & Aptitude
+
+- Completed **Statistics Lecture 3 (Exponential Distribution)** in **GATE Mathematics**. ✅
+- Finished **Aptitude DPP 8**. ✅
+- **Next target: Clear remaining Quantitative, Analytical & Spatial Aptitude DPPs, and execute Mahaabhyas Super 20 revision.** 🎯
+
+> **Precision today, mastery tomorrow. Onward.** 🚀
